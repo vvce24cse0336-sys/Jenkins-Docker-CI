@@ -2,6 +2,8 @@ pipeline {
     agent any
 
     environment {
+        REGISTRY   = "localhost:5002"
+        IMAGE_NAME = "anil-demo-app"
         PATH = "/opt/homebrew/bin:/Applications/Docker.app/Contents/Resources/bin:/usr/local/bin:${env.PATH}"
     }
 
