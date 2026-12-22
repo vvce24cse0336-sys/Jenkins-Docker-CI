@@ -26,14 +26,14 @@ pipeline {
         stage('3. Build & Tag Docker Image') {
             steps {
                 echo 'Building Docker image...'
-                sh 'docker build -t localhost:5000/abh-app:2 .'
+                sh 'docker build -t localhost:5002/abh-app:2 .'
             }
         }
 
         stage('4. Push Image to Registry') {
             steps {
                 echo 'Pushing Docker image to local registry...'
-                sh 'docker push localhost:5000/abh-app:2'
+                sh 'docker push localhost:5002/abh-app:2'
             }
         }
     }
